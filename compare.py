@@ -33,10 +33,9 @@ def plot_by_method(ax,name,results,target_freq): #creates a graph of frequency/t
             freq_vec.append(freq)
             note=get_note(freq)
             ax.text(t, freq, note, ha="center", va="bottom", fontsize=8) #note name above the point
-            ax.text(t, freq, f"{freq:.1f}", ha="center", va="top", fontsize=7) #frequency below the point
     ax.scatter(time_vec,freq_vec)
     ax.axhline(target_freq, color="red", linestyle="--", label=f"true {target_freq} Hz") #target frequency markline
-    ax.set_ylim(target_freq - 100, target_freq + 100)
+    ax.set_ylim(target_freq - 60, target_freq + 60)
     ax.set_title(name)
     ax.set_xlabel("Time [s]")
     ax.set_ylabel("Frequency [Hz]")
