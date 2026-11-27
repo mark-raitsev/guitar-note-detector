@@ -1,0 +1,5 @@
+__pycache__/
+.idea/
+.venv/
+main.py
+compare.png
