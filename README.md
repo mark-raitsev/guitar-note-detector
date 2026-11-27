@@ -48,4 +48,3 @@ python recorder.py   # record your own sample
 
 ## Notes
 File names are `<note><string number>_open` (E1 = string 1, E6 = string 6).
-I used Claude to learn about autocorrelation and to review my code.
